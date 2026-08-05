@@ -61,7 +61,7 @@ first_try_messages = [
     "Well... that game ended quickly."
 ]
 while True:
-    guess_number = random.randint(1,100)
+    guess_number = 1
 
     count = 0
     print("Choose Difficulty Level")
